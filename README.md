@@ -5,7 +5,10 @@ Segmenting mall customers into groups by annual income and spending score.
 kmeans_mall_customers.py — scaling, choosing k with inertia and silhouette, the final model, cluster centers in the original units, plots, and a look at what each cluster means.
 
 ## Dataset
-The script expects Mall_Customers.csv in the same folder.
+
+Download [Mall_Customers.csv](https://raw.githubusercontent.com/tirthajyoti/Machine-Learning-with-Python/master/Datasets/Mall_Customers.csv) and save it as `Mall_Customers.csv` in the same folder as `kmeans_mall_customers.py`.
+
+Open a terminal in that folder and run `python kmeans_mall_customers.py`.
 
 ## Results
 Silhouette score picks k = 5 (about 0.55).
