@@ -9,3 +9,4 @@ The script expects Mall_Customers.csv in the same folder.
 
 ## Results
 Silhouette score picks k = 5 (about 0.55).
+
