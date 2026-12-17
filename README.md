@@ -10,3 +10,14 @@ The script expects Mall_Customers.csv in the same folder.
 ## Results
 Silhouette score picks k = 5 (about 0.55).
 
+![Elbow method](./mall-customers-elbow.png)
+
+Inertia drops quickly up to k = 5, then decreases more slowly.
+
+![Silhouette score by k](./mall-customers-silhouette.png)
+
+The silhouette score is highest at k = 5 (0.555), so the model uses five clusters.
+
+![Mall customer clusters](./mall-customer-clusters.png)
+
+Each dot represents a customer. The colors show the five groups based on annual income and spending score, and the black Xs mark the cluster centers.
