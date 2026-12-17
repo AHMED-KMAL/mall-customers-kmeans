@@ -25,7 +25,7 @@ from sklearn.metrics import silhouette_score
 # K-Means does not accept NaN.
 # ======================================================================
 # %%
-df = pd.read_csv(r"D:\wael\k-means\Mall_Customers.csv")
+df = pd.read_csv("Mall_Customers.csv")
 
 print("shape:", df.shape)
 print(df.dtypes)
